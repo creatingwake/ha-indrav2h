@@ -1,0 +1,31 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "IndraV2H",
+        "description": "Hilfe zur Einrichtung findest du unter https://github.com/creatingwake/ha-indrav2h",
+        "data": {
+          "username": "Benutzername",
+          "password": "Passwort"
+        }
+      }
+    },
+    "error": {
+      "auth": "Benutzername oder Passwort ist falsch."
+    },
+    "abort": {
+      "single_instance_allowed": "Es ist nur eine Instanz zulässig."
+    }
+  },
+  "options": {
+    "step": {
+      "user": {
+        "data": {
+          "binary_sensor": "Binärsensor aktiviert",
+          "sensor": "Sensor aktiviert",
+          "switch": "Schalter aktiviert"
+        }
+      }
+    }
+  }
+}
